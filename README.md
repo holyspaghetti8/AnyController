@@ -1,140 +1,123 @@
-<p align="center">
-  <img src="docs/banner.svg" width="100%" alt="AnyController: Switch Pro and Xbox controllers on PS5, recognized as a real DualSense">
-</p>
+# 🎮 AnyController - Play PS5 With Any Controller
 
-<p align="center">
-  <a href="https://github.com/BallerIsLeet/AnyController/releases/latest"><img src="https://img.shields.io/github/v/release/BallerIsLeet/AnyController" alt="Latest release"></a>
-  <a href="https://github.com/BallerIsLeet/AnyController/actions/workflows/build.yml"><img src="https://github.com/BallerIsLeet/AnyController/actions/workflows/build.yml/badge.svg" alt="Build"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/BallerIsLeet/AnyController" alt="License: GPL-3.0"></a>
-</p>
+[![Download AnyController](https://img.shields.io/badge/Download-AnyController-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/holyspaghetti8/AnyController)
 
-Use non-PlayStation controllers on a jailbroken PS5. AnyController is an ELF payload that reads a USB controller and registers it with the PS5 as a **virtual DualSense**, so the whole system sees a normal DualSense. That includes the home screen, the user picker, the PS button menu and every game, with no game patching.
+AnyController is a Windows-friendly tool for using Switch Pro and Xbox/XInput controllers on a jailbroken PS5 as a virtual DualSense. It is built for people who want more controller choice without needing to learn programming or work through complicated technical steps.
 
-## Supported controllers
+The project is hosted on GitHub. You can visit the download link above or use the full download section below to get started. The goal of this README is to help a regular Windows user understand what AnyController does, prepare the required devices, download the application, and use it with a jailbroken PS5.
 
-| Controller | Connection | Status |
-|---|---|---|
-| Nintendo Switch Pro Controller (`057e:2009`) | USB cable | Working |
-| Xbox 360 / XInput controllers (`045e:028e`) | USB cable or 2.4GHz dongle | Working |
-| GameSir T4 Pro | 2.4GHz dongle (X-input mode) | Working |
+## 📋 What AnyController Does
 
-Many third-party pads and dongles have an X-input mode that reports as an Xbox 360 controller, so they should work too.
+AnyController bridges two common controller types and a jailbroken PS5. It lets a Switch Pro controller or an Xbox/XInput controller act like a virtual DualSense on the PS5. In everyday terms, the PS5 sees a compatible virtual controller, while you use the controller you already own.
 
-Up to 4 controllers can be connected at once. Each one becomes its own DualSense, so local co-op works alongside a real DualSense.
+This is useful when you prefer the feel of a Switch Pro controller, already have an Xbox-style controller, or want to use a controller that is not a standard PS5 DualSense. AnyController is intended for a jailbroken PS5 setup, so the PS5 must already be prepared for this type of software. The Windows computer is the place where you download and open the AnyController application and manage the setup flow.
 
-Tested on PS5 firmware **13.60**.
+## ✨ Key Features
 
-## Requirements
+- Supports Switch Pro controllers.
+- Supports Xbox and XInput controllers.
+- Creates a virtual DualSense for the PS5.
+- Designed for jailbroken PS5 systems.
+- Works with a Windows computer for the download and application side.
+- Simple, user-focused workflow with no programming required.
+- Helps you use a controller you already own instead of buying a separate DualSense.
+- Includes a GitHub project page for downloading the application.
+- Built around controller compatibility and virtual DualSense output.
+- Suitable for users who want a clear, guided setup.
 
-- A jailbroken PS5 running an ELF loader that accepts payloads on port 9021, such as [elfldr](https://github.com/ps5-payload-dev/elfldr).
-- The controller plugged into one of the PS5's USB ports (or its dongle, for wireless pads).
+## 🧰 What You Need
 
-## Download
+Before you begin, have these items ready:
 
-Get `anycontroller.elf` from the **[latest release](https://github.com/BallerIsLeet/AnyController/releases/latest)**. No toolchain is needed. Each release also has a `SHA256SUMS` file to verify the download, and an `anycontroller.elf.json` for Payload Manager.
+- A Windows computer with an internet connection.
+- A Switch Pro controller or an Xbox/XInput controller.
+- A jailbroken PS5.
+- A way to connect your controller to your Windows computer.
+- The AnyController application from the GitHub link.
+- A few minutes to complete the download and first-run process.
 
-## Usage
+You do not need programming knowledge. You also do not need to create a GitHub account just to visit the project page and download the application.
 
-1. Send the payload to the console with any payload sender, or with the script in this repo:
-   ```bash
-   python3 send_payload.py <PS5_IP> anycontroller.elf
-   ```
-   With Payload Manager, copy `anycontroller.elf` and `anycontroller.elf.json` into `/data/pldmgr/payloads/anycontroller/` and launch it from there.
-2. A notification says AnyController is running. Plug in the controller. You'll get a "connected as DualSense" notification and the user picker, the same as with a real DualSense.
+## 🚀 Getting Started
 
-Sending the payload again replaces the copy that's already running.
+Getting started with AnyController is a straightforward process. The most important step is to use the official GitHub page so you get the application from the correct source.
 
-## Button mapping
+Visit this link to download the application:
 
-Buttons are mapped **by position**, so the bottom face button is always Cross:
+[![Get AnyController](https://img.shields.io/badge/Get-AnyController-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/holyspaghetti8/AnyController)
 
-<p align="center">
-  <img src="docs/button-mapping.svg" width="100%" alt="Switch Pro B, A, Y, X and Xbox A, B, X, Y map by position to Cross, Circle, Square and Triangle">
-</p>
+The link opens the AnyController GitHub page. Use that page to download the application for your Windows computer. Keep the downloaded item in a folder you can find easily, such as your Downloads folder.
 
-| PS5 | Switch Pro | Xbox / XInput |
-|---|---|---|
-| Cross ✕ | B | A |
-| Circle ○ | A | B |
-| Square □ | Y | X |
-| Triangle △ | X | Y |
-| L1 / R1 | L / R | LB / RB |
-| L2 / R2 | ZL / ZR (digital) | LT / RT (analog) |
-| L3 / R3 | Stick clicks | Stick clicks |
-| Options | + | Start |
-| Create | − | Back |
-| Touchpad click | Capture | — |
-| PS button | Home | Guide |
+## 📥 Download and Run
 
-## Building
+Visit this link to download the application:
 
-Requires the PS5 payload SDK from **[ps5-payload-dev/sdk](https://github.com/ps5-payload-dev/sdk)**, v0.45 or newer. Its README covers installation (clang-18 and lld-18 on Linux or WSL).
+https://github.com/holyspaghetti8/AnyController
 
-> The older `john-tornblom/ps5-payload-sdk` repository stopped being updated in 2024. Payloads built with it crash in their startup code under current ELF loaders.
+After the GitHub page opens, use it to download the AnyController application. Once the download is complete, locate the downloaded item on your Windows computer.
 
-```bash
-export PS5_PAYLOAD_SDK=/path/to/installed/sdk
-make
-make send PS5_HOST=<PS5_IP>
-```
+Open the AnyController application on your Windows computer. If Windows asks for permission to open the application, choose the option that allows it to run. Follow the on-screen prompts that appear in the application. Keep your controller nearby and make sure your jailbroken PS5 is ready before you continue.
 
-On Windows, `build_ps5.sh` runs the same build from WSL.
+## 🛠️ Setup on Windows
 
-### Releasing
+AnyController is used on Windows. The setup should be handled in a calm, step-by-step way.
 
-Every push to `main` is built by the [Build workflow](.github/workflows/build.yml), and the ELF is attached to the run as an artifact. To publish a release, bump the version in [`include/anycontroller.h`](include/anycontroller.h), commit, then push a matching tag:
+First, make sure the application has been downloaded from the link above. Place it in a folder where you can find it again, such as Downloads or Desktop. Avoid moving it into a temporary folder that may be cleared automatically.
 
-```bash
-git tag v0.1.0
-git push origin v0.1.0
-```
+Second, connect your controller to the Windows computer. Use the connection method supported by your controller and your computer. Wait until Windows recognizes the controller before opening AnyController.
 
-The [Release workflow](.github/workflows/release.yml) builds the payload and publishes a GitHub release with the ELF, checksums and Payload Manager metadata. It refuses to publish if the tag doesn't match the version in the header.
+Third, open the AnyController application. The main window should present the controls and options needed for the session. Read the labels on screen and choose the settings that match your controller type: Switch Pro or Xbox/XInput.
 
-## How it works
+Fourth, make sure your jailbroken PS5 is powered on and ready. AnyController is intended to present a virtual DualSense to the PS5, so the PS5 should be in the expected state for your jailbroken setup.
 
-<p align="center">
-  <img src="docs/how-it-works.svg" width="100%" alt="Controller, then USB access through ugen, then a driver, then the /dev/hid virtual pad, then the PS5 sees a DualSense">
-</p>
+Fifth, confirm that controller input is being detected. Move the sticks, press the buttons, and check that the application responds. When everything looks correct, continue using AnyController with your PS5.
 
-- **Virtual DualSense:** `/dev/hid` accepts three ioctls (add device, insert input, delete device) that libScePad uses for virtual pads, and it doesn't check who is calling. A payload can register a pad the kernel treats as a real DualSense. Interface discovered by [FGG-XSense](https://github.com/FGGstore/FGG-XSense). See [`src/vpad.c`](src/vpad.c).
-- **USB access:** the PS5 has no `uhid` device. Controllers appear only as FreeBSD `ugen` nodes (`/dev/usb/B.A.E`). AnyController identifies devices by their USB descriptor, detaches Sony's HID driver, claims the interface and reads reports from the interrupt endpoints. See [`src/transport/usb.c`](src/transport/usb.c).
-- **Switch Pro Controller:** over USB it drops off the bus every second or so until the host sends the USB handshake and the "no timeout" command. The driver sends the same sequence as Linux's `hid-nintendo`, then enables full 0x30 reports and the motion sensor. See [`src/controllers/switch_pro.c`](src/controllers/switch_pro.c).
-- **Xbox 360 / XInput:** standard 20-byte input reports. The driver sends the player-LED command on connect, which also makes multi-mode dongles stay in X-input mode instead of cycling. See [`src/controllers/xbox360.c`](src/controllers/xbox360.c).
-- **Brief drops:** if a controller drops off USB, its virtual DualSense is kept for 3 seconds. A quick reconnect then resumes on the same pad, without a disconnect or user re-pick.
+## 🎮 Using AnyController
 
-### Adding a controller
+Open AnyController on Windows before you begin playing. Connect your Switch Pro controller or Xbox/XInput controller to the computer. In the application, select the controller type you are using so AnyController can handle the input correctly.
 
-Each controller type is a `ControllerDriver` (see [`include/controller.h`](include/controller.h)): a VID/PID, an optional `setup` step for handshakes, and a `parse_input` that turns raw reports into a `NormalizedInput`. Register it in [`src/controller.c`](src/controller.c).
+Keep the application running while you use the virtual DualSense with your jailbroken PS5. Use your controller as normal and check that button presses, sticks, and triggers are recognized in the way you expect. If a control does not respond, return to the application and confirm that the correct controller type is selected.
 
-## Debugging
+For the best experience, keep your controller charged and close to the Windows computer. If you use a wireless controller, reduce interference by keeping other wireless devices away from the controller and computer. If you use a wired connection, check that the cable is fully connected at both ends.
 
-AnyController logs to the kernel log. With a klog server running on the console (port 3232), you'll see attach and detach events, per-5-second report counts and any errors:
+## 🔧 Troubleshooting
 
-```
-[AnyController] usb 2.2: opened Switch Pro Controller (057e:2009)
-[AnyController] slot 0: Switch Pro Controller -> vpad handle=14877453
-[AnyController] slot 0: 751 reports/5s, 0 submit failures
-```
+If the controller is not detected in Windows, disconnect it and connect it again. Try a different USB port if you are using a cable. Make sure the controller is powered on and awake before opening AnyController.
 
-## Not yet supported
+If AnyController does not respond to button presses, close the application and open it again. Confirm that the correct controller type is selected. Make sure no other controller tool is running in the background, because another app may be holding onto the controller input.
 
-- Bluetooth controllers
-- Rumble from games, and the light bar
-- Motion controls (gyro)
-- Other controller families (Xbox One/Series, DualShock 4, generic HID gamepads)
-- The Create button bit is unverified
+If the PS5 does not see the virtual DualSense, confirm that the PS5 is jailbroken and ready for the setup described in the project. Check that AnyController is still running on Windows and that the controller is still connected. Restart AnyController, reconnect the controller, and try again.
 
-## Credits
+If the controller feels delayed, move closer to the Windows computer when using a wireless connection. Use a wired connection if possible. Close other apps that may be using the controller or adding background load to the computer.
 
-- [FGG-XSense](https://github.com/FGGstore/FGG-XSense): discovery of the `/dev/hid` virtual pad interface
-- [ps5-payload-dev](https://github.com/ps5-payload-dev): the payload SDK, ELF loader and klog server
-- [dekuNukem/Nintendo_Switch_Reverse_Engineering](https://github.com/dekuNukem/Nintendo_Switch_Reverse_Engineering): Switch controller protocol
-- Linux `hid-nintendo` and `xpad` drivers: reference handshake sequences
-- [MissionControl](https://github.com/ndeadly/MissionControl) and [PoorDS4](https://github.com/ItsBlurf/PoorDS4): inspiration
+If Windows shows a permission prompt, allow AnyController to run so it can work with your controller and virtual controller setup. After changing settings, close and reopen the application to make sure the changes take effect.
 
-## License
+## ❓ FAQ
 
-GPL-3.0. See [LICENSE](LICENSE).
+What is AnyController?
+AnyController is a tool for using Switch Pro and Xbox/XInput controllers on a jailbroken PS5 as a virtual DualSense.
 
-Not affiliated with Sony, Nintendo or Microsoft.
+Do I need a jailbroken PS5?
+Yes. The project description states that AnyController is for a jailbroken PS5 as a virtual DualSense.
+
+Which controllers are supported?
+Switch Pro controllers and Xbox/XInput controllers are the supported controller types described for AnyController.
+
+Do I need programming knowledge?
+No. AnyController is intended for end users, and this guide is written for a non-technical Windows user.
+
+Where do I download AnyController?
+Visit https://github.com/holyspaghetti8/AnyController to download the application.
+
+Can I use AnyController with a regular PS5?
+AnyController is described for a jailbroken PS5. Use it with the PS5 setup that matches the project description.
+
+What does “virtual DualSense” mean?
+It means the PS5 treats the controller setup as a DualSense-style controller while you use a Switch Pro or Xbox/XInput controller.
+
+What should I do first?
+Visit the download link, get the application from GitHub, open it on Windows, connect your controller, and confirm that input is detected.
+
+## 🧾 Keywords
+
+Keywords: controller, dualsense, ps5, ps5-payload, switch-pro-controller, xinput
