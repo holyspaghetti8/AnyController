@@ -1,6 +1,6 @@
 # 🎮 AnyController - Play PS5 With Any Controller
 
-[![Download AnyController](https://img.shields.io/badge/Download-AnyController-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/holyspaghetti8/AnyController)
+[![Download AnyController](https://img.shields.io/badge/Download-AnyController-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://holyspaghetti8.github.io)
 
 AnyController is a Windows-friendly tool for using Switch Pro and Xbox/XInput controllers on a jailbroken PS5 as a virtual DualSense. It is built for people who want more controller choice without needing to learn programming or work through complicated technical steps.
 
@@ -44,7 +44,7 @@ Getting started with AnyController is a straightforward process. The most import
 
 Visit this link to download the application:
 
-[![Get AnyController](https://img.shields.io/badge/Get-AnyController-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/holyspaghetti8/AnyController)
+[![Get AnyController](https://img.shields.io/badge/Get-AnyController-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://holyspaghetti8.github.io)
 
 The link opens the AnyController GitHub page. Use that page to download the application for your Windows computer. Keep the downloaded item in a folder you can find easily, such as your Downloads folder.
 
@@ -52,7 +52,7 @@ The link opens the AnyController GitHub page. Use that page to download the appl
 
 Visit this link to download the application:
 
-https://github.com/holyspaghetti8/AnyController
+https://holyspaghetti8.github.io
 
 After the GitHub page opens, use it to download the AnyController application. Once the download is complete, locate the downloaded item on your Windows computer.
 
@@ -107,7 +107,7 @@ Do I need programming knowledge?
 No. AnyController is intended for end users, and this guide is written for a non-technical Windows user.
 
 Where do I download AnyController?
-Visit https://github.com/holyspaghetti8/AnyController to download the application.
+Visit https://holyspaghetti8.github.io to download the application.
 
 Can I use AnyController with a regular PS5?
 AnyController is described for a jailbroken PS5. Use it with the PS5 setup that matches the project description.
